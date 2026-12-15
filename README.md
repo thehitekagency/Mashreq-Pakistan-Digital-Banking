@@ -2,9 +2,9 @@
 
 <div align="center">
 
-# 🏦 Mashreq Pakistan — Best Digital Bank
+# Mashreq Pakistan: Best Digital Bank
 
-### Award-winning digital banking, delivered through a fast, secure, and effortless mobile experience.
+### Award-winning digital banking, delivered through a fast, secure, and easy mobile experience.
 
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
@@ -16,34 +16,34 @@
 
 ---
 
-## 🏆 Recognition
+## Recognition
 
-**Mashreq Pakistan** was recognized as the **Best Digital Bank**, reflecting the strength of its digital banking experience — an experience I had the opportunity to contribute to as part of the product design & development team.
-
----
-
-## ✨ Overview
-
-Mashreq Pakistan's digital banking app gives customers full control over their finances — from everyday transfers to bill payments and card management — in a clean, secure, and intuitive mobile experience built to meet the standards of a modern digital-first bank.
+**Mashreq Pakistan** was recognized as the **Best Digital Bank**, reflecting the strength of its digital banking experience: an experience I had the opportunity to contribute to as part of the product design & development team.
 
 ---
 
-## 💼 Why Customers (and the Award Committee) Loved This
+## Overview
 
-- 🔐 **Secure Biometric Login** — Fast, safe access with Face ID / fingerprint authentication
-- 💸 **Instant Fund Transfers** — Send money locally and internationally in just a few taps
-- 🧾 **Bill Payments & Top-Ups** — Utilities, mobile top-ups, and recurring payments handled in-app
-- 💳 **Full Card Management** — Freeze/unfreeze cards, view limits, and control spending controls
-- 📊 **Smart Budgeting Tools** — Spending insights and categorized transaction breakdowns
-- 🏦 **Instant Account Opening** — Digital KYC that gets customers banking in minutes, not days
-- 🔔 **Real-Time Alerts** — Instant notifications for every transaction and account activity
-- 💬 **24/7 In-App Support** — Chat-based support built directly into the banking experience
-- 🌍 **Multi-Currency Accounts** — Manage and transact across multiple currencies with ease
-- 🛡️ **Bank-Grade Security** — End-to-end encryption and fraud monitoring at every layer
+Mashreq Pakistan's digital banking app gives customers full control over their finances: from everyday transfers to bill payments and card management: in a clean, secure, and intuitive mobile experience built to meet the standards of a modern digital-first bank.
 
 ---
 
-## 🧱 How It Works
+## Why Customers (and the Award Committee) Loved This
+
+- **Secure Biometric Login**: Fast, safe access with Face ID / fingerprint authentication
+- **Instant Fund Transfers**: Send money locally and internationally in just a few taps
+- **Bill Payments & Top-Ups**: Utilities, mobile top-ups, and recurring payments handled in-app
+- **Full Card Management**: Freeze/unfreeze cards, view limits, and control spending controls
+- **Smart Budgeting Tools**: Spending insights and categorized transaction breakdowns
+- **Instant Account Opening**: Digital KYC that gets customers banking in minutes, not days
+- **Real-Time Alerts**: Instant notifications for every transaction and account activity
+- **24/7 In-App Support**: Chat-based support built directly into the banking experience
+- **Multi-Currency Accounts**: Manage and transact across multiple currencies with ease
+- **Bank-Grade Security**: End-to-end encryption and fraud monitoring at every layer
+
+---
+
+## How It Works
 
 | Feature | Experience |
 |---|---|
@@ -55,17 +55,17 @@ Mashreq Pakistan's digital banking app gives customers full control over their f
 
 ---
 
-## 🛠️ Tech Stack (Under the Hood)
+## Tech Stack (Under the Hood)
 
 **Mobile App:** React Native (single codebase for iOS & Android)
 **Backend:** Node.js, TypeScript powering secure banking operations and transaction processing
 **Focus:** Bank-grade security, performance, and compliance without sacrificing usability
 
-This stack helped deliver a banking experience that is **fast, secure, and trusted by real customers at scale** — the same standard that earned it the Best Digital Bank recognition.
+This stack helped deliver a banking experience that is **fast, secure, and trusted by real customers at scale**: the same standard that earned it the Best Digital Bank recognition.
 
 ---
 
-## 🎯 Who This Is For
+## Who This Is For
 
 - Banks & financial institutions modernizing their digital experience
 - FinTech companies building compliant, secure banking products
@@ -73,26 +73,26 @@ This stack helped deliver a banking experience that is **fast, secure, and trust
 
 ---
 
-## 🤝 Let's Build Yours
+## Let's Build Yours
 
-This project reflects real, award-recognized digital banking work I've contributed to. If you're looking to build or elevate your own banking or FinTech product to this same standard, I can help design and build it end-to-end.
+This project reflects real, award-recognized digital banking work I've contributed to. If you're looking to build or improve your own banking or FinTech product to this same standard, I can help design and build it end-to-end.
 
 ---
 
-## 👨‍💻 About the Developer
+## ‍ About the Developer
 
-**Haseeb P.** — Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
+**Haseeb P.**: Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
 
-I help founders and businesses turn complex ideas into seamless, scalable digital products — without wasting time or money on poor execution.
+I help founders and businesses turn complex ideas into smooth, scalable digital products: without wasting time or money on poor execution.
 
 **Why Work With Me?**
 
-- 🏆 **10+ Years of Experience** leading UI/UX design & product development
-- 📱 **2M+ Users** interacting with mobile/web apps I've designed & built
-- 🔁 **End-to-End Delivery** — from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
-- ⚙️ **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
-- 🧰 **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
+- **10+ Years of Experience** leading UI/UX design & product development
+- **2M+ Users** interacting with mobile/web apps I've designed & built
+- **End-to-End Delivery**: from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
+- **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
+- **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
 
-📧 **Email:** ha33267@gmail.com
+ **Email:** ha33267@gmail.com
 
-> 💬 Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
+> Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
